@@ -15,8 +15,6 @@ This portfolio case study documents how four retail data tables were cleaned, mo
 
 > **Workbook scope:** The linked article does not provide the original transaction-level Excel workbook or raw rows. The included [Excel companion workbook](Project%20Files/Retail_Sales_Analysis_Companion.xlsx) organises the reported aggregate figures, documented methods and findings. It does not claim to be the original refreshable model, PivotTable file or interactive dashboard, and no transaction records have been invented.
 
-![Static portfolio illustration of selected published metrics and findings. This is not a screenshot of the original Excel dashboard.](Images/dashboard-overview.png)
-
 ## Table of Contents
 
 - [Project Overview](#project-overview)
@@ -81,8 +79,6 @@ Power Query was used to prepare the source tables. The documented steps were:
 
 **Source-definition note:** The article lists `Unit_Price` among the sales fields and separately describes a gross-revenue custom column as `Quantity × Cost per box`, followed by `Actual Revenue = Revenue − (Revenue × Discount_Rate)`. This repository preserves those statements as published rather than resolving the field distinction without the underlying workbook.
 
-![Documented workflow from source tables through Excel reporting and recommendations](Images/analysis-workflow.png)
-
 ## Analysis
 
 ![05 Analysis](https://img.shields.io/badge/05-Analysis-1F6FEB?style=for-the-badge)
@@ -121,7 +117,9 @@ The PivotTables grouped measures by the descriptive fields in the Data Model, al
 
 The article describes an interactive Excel dashboard with KPI cards for total revenue, previous-year revenue, transactions and quantity sold. Its visualisations covered revenue by product, revenue by location, transactions by payment method and monthly revenue. Slicers for **Year**, **Payment Method** and **Sales Channel** were connected to the reports through the Data Model.
 
-The image above is a static portfolio illustration recreated from the article's reported figures. It is **not** a captured screenshot of the original workbook or a functional dashboard.
+![Original Excel dashboard screenshot from the project article](Images/Dashboard.png)
+
+This is the dashboard image supplied from the article, included without generating or recreating a replacement visual.
 
 ## Key Insights
 
@@ -167,10 +165,7 @@ The documented project shows an end-to-end Excel workflow: clean and standardise
 ### Repository files
 
 - [Excel documentation companion workbook](Project%20Files/Retail_Sales_Analysis_Companion.xlsx)
-- [Dashboard-style findings illustration](Images/dashboard-overview.png)
-- [Dashboard illustration HTML source](Images/dashboard-overview.html)
-- [Analysis workflow diagram](Images/analysis-workflow.png)
-- [Workflow diagram source](Images/analysis-workflow.mmd)
+- [Original dashboard screenshot from the article](Images/Dashboard.png)
 - [Workbook generator script](scripts/generate_companion.py)
 
 ### Source
