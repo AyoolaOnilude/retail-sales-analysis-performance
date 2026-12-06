@@ -1,0 +1,13 @@
+flowchart TB
+  A[Source tables<br/>SalesPerson • Products • Location • Retail_Sales] --> B[Power Query<br/>Trim • Clean • Standardise<br/>Set types • Remove duplicates]
+  B --> C[Product details merge<br/>Left Outer Join on product name]
+  C --> D[Excel Data Model<br/>Retail_Sales fact table • Star schema]
+  E[Calendar table<br/>731 daily records • 2024–2025] --> D
+  D --> F[Power Pivot measures<br/>Revenue • Quantity • Transactions • Prior-year revenue]
+  F --> G[PivotTables<br/>Product • Location • Payment • Salesperson • Monthly]
+  G --> H[Excel dashboard<br/>KPI cards • Charts • Year / Payment / Channel slicers]
+  H --> I[Recommendations<br/>Inventory • Promotions • Markets • Sales development]
+  classDef stage fill:#eaf3f8,stroke:#246b9e,color:#17324d,stroke-width:1.5px
+  classDef source fill:#e9f7f5,stroke:#20a39e,color:#17324d,stroke-width:1.5px
+  class A,E source
+  class B,C,D,F,G,H,I stage

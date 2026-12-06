@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retail Sales Performance — Published Findings</title>
+<style>
+:root{--navy:#17324d;--blue:#246b9e;--teal:#20a39e;--ink:#243746;--muted:#617381;--bg:#f2f6f9;--line:#dce6ed;--white:#fff;--pale:#eaf3f8;--gold:#d69e2e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,Segoe UI,Arial,sans-serif}
+main{width:1320px;margin:0 auto;padding:30px 34px 26px;background:linear-gradient(155deg,#f7fafc,#edf4f8)}
+header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:20px}
+.eyebrow{text-transform:uppercase;letter-spacing:.13em;color:var(--teal);font-size:12px;font-weight:800}
+h1{font-size:31px;line-height:1.1;color:var(--navy);margin:6px 0 8px} .subtitle{margin:0;color:var(--muted);font-size:14px}
+.stamp{background:#fff4d8;color:#755311;border:1px solid #f0d48d;padding:9px 12px;border-radius:9px;font-size:11px;font-weight:800;letter-spacing:.03em;text-align:center;max-width:245px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
+.card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:17px 19px;box-shadow:0 5px 16px rgba(23,50,77,.045)}
+.kpi-label{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.04em;text-transform:uppercase}.kpi-value{font-size:27px;font-weight:800;color:var(--navy);margin-top:8px}.kpi-note{font-size:12px;color:var(--muted);margin-top:5px}
+.section-title{font-size:17px;color:var(--navy);margin:4px 0 12px;font-weight:800}
+.insights{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.insight{min-height:168px}.tag{display:inline-block;border-radius:20px;padding:4px 9px;background:var(--pale);color:var(--blue);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.insight h3{margin:10px 0 5px;font-size:17px;color:var(--navy)}.big{font-size:22px;font-weight:800;color:var(--teal)}.copy{color:var(--muted);font-size:13px;margin:5px 0 0}
+.bottom{display:grid;grid-template-columns:1.05fr 1fr;gap:14px;margin-top:14px}.list{margin:7px 0 0;padding-left:18px;color:var(--muted);font-size:13px}.list li{margin:5px 0}
+footer{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);font-size:11px;color:var(--muted);display:flex;justify-content:space-between;gap:20px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div><div class="eyebrow">Excel · Power Query · Power Pivot</div><h1>Retail Sales Performance Analysis</h1><p class="subtitle">Selected findings from the documented 2024–2025 case study</p></div>
+    <div class="stamp">PORTFOLIO ILLUSTRATION<br>Not a screenshot of the original Excel dashboard</div>
+  </header>
+  <section class="kpis" aria-label="Published project KPIs">
+    <div class="card"><div class="kpi-label">Total revenue</div><div class="kpi-value">$49,134,250</div><div class="kpi-note">After discounts, as reported</div></div>
+    <div class="card"><div class="kpi-label">Previous-year revenue</div><div class="kpi-value">$23.34M</div><div class="kpi-note">Value reported in the article</div></div>
+    <div class="card"><div class="kpi-label">Transactions</div><div class="kpi-value">246</div><div class="kpi-note">Cleaned records after deduplication</div></div>
+    <div class="card"><div class="kpi-label">Quantity sold</div><div class="kpi-value">4,805</div><div class="kpi-note">Boxes</div></div>
+  </section>
+  <div class="section-title">Documented performance signals</div>
+  <section class="insights">
+    <article class="card insight"><span class="tag">Product</span><h3>Revenue leader</h3><div class="big">Dangote Sugar 50kg</div><p class="copy">$11,528,250 revenue, approximately 23% of total. Bournvita 500g led volume at 465 boxes.</p></article>
+    <article class="card insight"><span class="tag">Geography</span><h3>Top reported country</h3><div class="big">India · $13,866,125</div><p class="copy">Approximately 28% of total revenue. South Africa followed at approximately $10.1M.</p></article>
+    <article class="card insight"><span class="tag">Payments</span><h3>Transfer led narrowly</h3><div class="big">67 of 246</div><p class="copy">POS followed with 66 transactions; Credit had 57 and Cash had 56.</p></article>
+  </section>
+  <section class="bottom">
+    <article class="card"><span class="tag">Seasonality</span><h3>Monthly revenue pattern</h3><ul class="list"><li>February was strongest at approximately $6.7M.</li><li>August followed at approximately $6.0M.</li><li>October–December totaled approximately $5.6M (11.4% of revenue).</li></ul></article>
+    <article class="card"><span class="tag">Reporting design</span><h3>Interactive dashboard filters</h3><ul class="list"><li>Year</li><li>Payment Method</li><li>Sales Channel</li></ul><p class="copy">The source article describes KPI cards, PivotTable-linked charts and slicers.</p></article>
+  </section>
+  <footer><span>Source: Ayoola Onilude, Medium article linked in the repository README.</span><span>Approximate figures are marked as reported; this illustration does not recreate the original workbook.</span></footer>
+</main>
+</body>
+</html>
